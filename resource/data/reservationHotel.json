@@ -1,0 +1,26 @@
+[
+  {
+    "code": 1,
+    "entryDate": "2025-07-28T10:15",
+    "departureDate": "2025-08-01T10:10",
+    "customerName": "Juan",
+    "roomNumber": 1,
+    "status": 1
+  },
+  {
+    "code": 2,
+    "entryDate": "2025-07-14",
+    "departureDate": "2025-07-18",
+    "customerName": "Dayana",
+    "roomNumber": 2,
+    "status": 0
+  },
+  {
+    "code": 3,
+    "entryDate": "2025-07-28",
+    "departureDate": "2025-08-12",
+    "customerName": "Nicolas",
+    "roomNumber": 1,
+    "status": 0
+  }
+]

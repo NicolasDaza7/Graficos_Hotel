@@ -1,0 +1,20 @@
+[
+  {
+    "RoomNumber": 2,
+    "Type": "Doble",
+    "state": "OCUPADA",
+    "employeeName": "Nicolas"
+  },
+  {
+    "RoomNumber": 1,
+    "Type": "Sencilla",
+    "state": "DISPONIBLE",
+    "employeeName": "Jose"
+  },
+  {
+    "RoomNumber": 3,
+    "Type": "Doble",
+    "state": "DISPONIBLE",
+    "employeeName": "Jose"
+  }
+]
